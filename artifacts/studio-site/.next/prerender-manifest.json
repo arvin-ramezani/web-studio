@@ -1,1 +1,37 @@
-{"version":4,"routes":{"/en":{},"/fa":{}},"dynamicRoutes":{"/[locale]":{"dataRoute":null,"dataRouteRegex":null,"fallback":null,"fallbackRevalidate":false,"fallbackSourceRoute":"/[locale]","routeRegex":"^\\/([^/]+?)(?:\\/)?$","allowHeader":[]}},"notFoundRoutes":[],"preview":{"previewModeId":"8eeeb41ea436a3f3aa86e85c2c45e9b6","previewModeSigningKey":"a00590bb58e3ee0d37da2cd087dafc7949c752e0b520cee20bd9105eacb77809","previewModeEncryptionKey":"2358a329ff4aad2bc4b91cbaa727c96de83de97c438efb1401449c63cf9d5803"}}
+{
+  "version": 4,
+  "routes": {
+    "/_not-found": {
+      "initialStatus": 404,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/_not-found",
+      "dataRoute": "/_not-found.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    }
+  },
+  "dynamicRoutes": {},
+  "notFoundRoutes": [],
+  "preview": {
+    "previewModeId": "64f8b94158be0c6dfc8485d3aa3ddaff",
+    "previewModeSigningKey": "40b320c4e1ee224f71e3b2b6b1daf0248c9f4ef271affad7513f9cc300bd7542",
+    "previewModeEncryptionKey": "0e865eebf595acc724bd193ac5f97233b5f90ac816869f5b57f29e194dc87333"
+  }
+}

@@ -1,4 +1,4 @@
-// File: D:\_workplace\_web-studio\artifacts\studio-site\src\app\[locale]\layout.tsx
+// File: D:\_workplace\velorian\artifacts\studio-site\src\app\[locale]\layout.tsx
 import * as entry from '../../../../src/app/[locale]/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

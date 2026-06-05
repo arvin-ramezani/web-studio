@@ -4,6 +4,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { ThemeProvider } from "@/components/ThemeProvider";
+// @ts-ignore: global CSS import types are handled by Next.js
 import "../globals.css";
 
 export const metadata: Metadata = {
